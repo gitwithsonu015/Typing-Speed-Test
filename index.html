@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Typing Speed Test</h1>
+
+    <section class="test-area">
+      <div id="text-display" class="text-display"></div>
+
+      <textarea id="input" class="input" placeholder="Start typing here..." rows="5" autofocus></textarea>
+
+      <div class="controls">
+        <button id="restart">Restart</button>
+        <select id="mode">
+          <option value="time">Time: 60s</option>
+          <option value="words">Words: 25</option>
+        </select>
+      </div>
+
+      <div class="stats">
+        <div><strong>Time:</strong> <span id="time">60</span>s</div>
+        <div><strong>WPM:</strong> <span id="wpm">0</span></div>
+        <div><strong>Accuracy:</strong> <span id="accuracy">100</span>%</div>
+        <div><strong>Errors:</strong> <span id="errors">0</span></div>
+      </div>
+
+      <div id="results" class="results hidden">
+        <h2>Results</h2>
+        <p><strong>WPM:</strong> <span id="res-wpm"></span></p>
+        <p><strong>Accuracy:</strong> <span id="res-accuracy"></span>%</p>
+        <p><strong>Errors:</strong> <span id="res-errors"></span></p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>Sample texts are randomized for practice.</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
